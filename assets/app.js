@@ -1,4 +1,4 @@
-const API_BASE = "https://biznexa-backend.onrender.com"; // Change to your deployed HTTPS API URL before launch.
+const API_BASE = "https://accounting-backend.sarathtaj.workers.dev"; // Change to your deployed HTTPS API URL before launch.
 
 document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
 
