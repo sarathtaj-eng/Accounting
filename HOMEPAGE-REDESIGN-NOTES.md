@@ -6,5 +6,5 @@
 - Updated homepage title and SEO description.
 
 ## Important before publishing
-The banner's WhatsApp button currently links to `https://wa.me/971500000000`. Replace `971500000000` in `index.html` with BizNexa's real WhatsApp number in international format (digits only).
+The banner WhatsApp button links to BizNexa's business WhatsApp number: `https://wa.me/971558947115`.
 The rest of the existing frontend is preserved.
