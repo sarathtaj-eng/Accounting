@@ -13,3 +13,55 @@
   .home-comparison-image{width:100%;height:auto;max-height:none;object-fit:contain}
   .home-whatsapp-link{right:2%;bottom:3%;width:19%;height:12%}
 }
+
+
+/* Approved BizNexa mobile opening — desktop styles intentionally remain unchanged. */
+.mobile-opening,.mobile-service-panel,.mobile-whatsapp-bar{display:none}
+@media(max-width:760px){
+  body{background:#062c3b;padding-bottom:76px}
+  .site-header{height:74px;background:#062b3a;border:0;color:#fff;position:relative}
+  .site-header .container{width:calc(100% - 30px)}
+  .site-header .brand{color:#fff;font-size:1.28rem;gap:10px}
+  .site-header .brand-mark{width:42px;height:42px;border-radius:11px;background:linear-gradient(145deg,#14e58a,#00b86c);box-shadow:none;font-size:1.45rem}
+  .site-header .brand small{color:#d0e4e5;font-size:.48rem;letter-spacing:.13em}
+  .menu-toggle{color:#fff;font-size:1.8rem;padding:4px 0 4px 10px}
+  .main-nav{top:74px;background:#062b3a;color:#fff;border-top:1px solid #ffffff20;box-shadow:0 18px 30px #00121c66}
+  .main-nav a{color:#fff;border-color:#ffffff18}
+  .main-nav a:hover,.main-nav a.active{color:#27e78d}
+  .main-nav .nav-cta{background:#08c875;color:#032b25}
+  .mobile-opening{display:block;position:relative;isolation:isolate;overflow:hidden;min-height:410px;padding:29px 0 18px;background:radial-gradient(ellipse at 92% 24%,#087e87 0,transparent 38%),linear-gradient(155deg,#062c3d 0%,#002c3b 57%,#00534c 100%);color:#fff}
+  .mobile-opening:before{content:"";position:absolute;z-index:-1;right:-4%;top:48px;width:66%;height:280px;background:linear-gradient(90deg,#052c3b 0%,#052c3b12 42%,transparent 100%),url('biznexa-mobile-hero.webp') center 25%/cover no-repeat;opacity:.98;border-radius:48% 0 0 42%;mask-image:linear-gradient(90deg,transparent 0%,#000 28%)}
+  .mobile-opening:after{content:"";position:absolute;z-index:-1;right:-12%;top:54px;width:72%;height:245px;border-radius:50%;border:1px solid #13d8b033;box-shadow:0 0 0 22px #13d8b00b,0 0 0 46px #13d8b008;pointer-events:none}
+  .mobile-opening-inner{width:calc(100% - 42px);max-width:520px;margin:auto;position:relative;z-index:1}
+  .mobile-accent-line{display:block;width:43px;height:3px;background:#05e88d;margin:0 0 13px}
+  .mobile-opening h1{font-size:clamp(2rem,8vw,2.75rem);line-height:1.02;letter-spacing:-.045em;font-weight:800;max-width:340px;margin:0 0 13px;text-shadow:0 2px 12px #00243266}
+  .mobile-opening h1 em{font-style:normal;color:#00ed86}
+  .mobile-opening p{font-size:1rem;line-height:1.3;color:#fff;max-width:245px;margin:0 0 13px;text-shadow:0 1px 7px #002432}
+  .mobile-opening-actions{display:flex;flex-direction:column;align-items:center;gap:9px;width:100%;max-width:370px;position:relative;z-index:2}
+  .mobile-primary-cta{height:48px;width:100%;border-radius:999px;background:linear-gradient(90deg,#00e879,#00d66d);color:#002c27;display:flex;align-items:center;justify-content:center;gap:10px;font-size:.91rem;font-weight:800;box-shadow:0 8px 22px #00d87838}
+  .mobile-primary-cta span{font-size:1.2rem}.mobile-primary-cta b{font-size:1.6rem;line-height:0;margin-left:2px}
+  .mobile-secondary-cta{height:41px;min-width:68%;padding:0 18px;border:1.5px solid #fff;border-radius:999px;color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:.9rem;background:#001e2c66}
+  .mobile-secondary-cta span{font-size:.85rem}
+  .mobile-service-panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative;z-index:4;width:calc(100% - 24px);max-width:560px;margin:-1px auto 0;padding:13px 8px;background:#fff;border-radius:17px;box-shadow:0 8px 26px #001b2440;overflow:hidden}
+  .mobile-service-panel a{min-height:90px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:3px;padding:5px 3px;color:#071d2c;line-height:1.12}
+  .mobile-service-panel a:nth-child(2),.mobile-service-panel a:nth-child(5){border-left:1px solid #dbe3e7;border-right:1px solid #dbe3e7}
+  .mobile-service-panel a:nth-child(n+4){border-top:1px solid #e2e8eb}
+  .mobile-service-icon{height:36px;display:grid;place-items:center;color:#078b60;font-size:2rem;font-weight:700;line-height:1}
+  .mobile-service-panel strong{font-size:.72rem;font-weight:800;letter-spacing:-.025em}
+  .mobile-whatsapp-bar{display:flex;position:fixed;z-index:100;left:16px;right:16px;bottom:12px;height:52px;align-items:center;justify-content:center;gap:10px;border-radius:999px;background:linear-gradient(90deg,#00d875,#00bd67);color:#fff;font-size:1rem;font-weight:800;box-shadow:0 7px 22px #001a1c66}
+  .mobile-whatsapp-bar span{font-size:1.5rem}
+  /* Hide the desktop comparison artwork on phones; its original desktop version is untouched. */
+  .home-comparison,.trust-strip{display:none}
+  /* Retain the site's real content below the new mobile opening. */
+  .section{background:#fff;padding:54px 0}
+  .section-soft{background:#f3f8f7}
+  .site-footer{padding-bottom:24px}
+}
+@media(max-width:380px){
+  .mobile-opening{min-height:400px;padding-top:25px}
+  .mobile-opening h1{font-size:1.95rem}
+  .mobile-opening p{font-size:.93rem}
+  .mobile-service-panel{width:calc(100% - 18px);padding:10px 5px}
+  .mobile-service-panel a{min-height:86px}
+  .mobile-service-panel strong{font-size:.67rem}
+}
