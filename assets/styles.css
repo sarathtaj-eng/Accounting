@@ -65,3 +65,28 @@
   .mobile-service-panel a{min-height:86px}
   .mobile-service-panel strong{font-size:.67rem}
 }
+
+
+/* One-time 10-second service-balloon intro, floating in front of the live page on all screen sizes. */
+.service-balloon-intro{display:block;position:fixed;inset:118px 0 0;z-index:80;overflow:hidden;pointer-events:none;isolation:isolate}
+.service-balloon{--balloon-color:100,180,230;position:absolute;bottom:-210px;width:clamp(132px,14vw,184px);height:clamp(166px,18vw,224px);border-radius:52% 52% 47% 47% / 43% 43% 57% 57%;display:flex;align-items:center;justify-content:center;padding:18px 14px 28px;text-align:center;color:#17364a;font-size:clamp(.68rem,1.05vw,.88rem);font-weight:800;letter-spacing:.035em;line-height:1.2;opacity:0;
+  background:radial-gradient(ellipse at 31% 20%,rgba(255,255,255,.78) 0%,rgba(255,255,255,.30) 10%,rgba(var(--balloon-color),.22) 35%,rgba(var(--balloon-color),.12) 72%,rgba(255,255,255,.22) 100%);
+  border:1px solid rgba(var(--balloon-color),.48);box-shadow:inset -9px -12px 20px rgba(var(--balloon-color),.10),inset 8px 8px 18px rgba(255,255,255,.34),0 8px 24px rgba(0,30,50,.08);
+  backdrop-filter:blur(1px);-webkit-backdrop-filter:blur(1px);animation:service-balloon-rise 3.34s cubic-bezier(.22,.62,.34,1) both}
+.service-balloon:before{content:"";position:absolute;top:13%;left:17%;width:22%;height:37%;border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));transform:rotate(22deg);filter:blur(2px)}
+.service-balloon i{position:absolute;bottom:-7px;left:calc(50% - 5px);width:10px;height:12px;background:rgba(var(--balloon-color),.22);border:1px solid rgba(var(--balloon-color),.36);clip-path:polygon(0 0,100% 0,50% 100%)}
+.service-balloon i:after{content:"";position:absolute;top:9px;left:4px;width:1px;height:30px;background:rgba(255,255,255,.65);transform:translateY(4px)}
+.service-balloon span{position:relative;z-index:1;text-shadow:0 1px 1px rgba(255,255,255,.75)}
+.balloon-blue{--balloon-color:54,169,220;left:12%;animation-delay:0s}
+.balloon-gold{--balloon-color:226,181,64;right:12%;animation-delay:0s}
+.balloon-green{--balloon-color:42,190,139;left:14%;animation-delay:3.32s}
+.balloon-purple{--balloon-color:157,126,225;right:14%;animation-delay:3.32s}
+.balloon-pink{--balloon-color:226,128,164;left:12%;animation-delay:6.64s}
+.balloon-teal{--balloon-color:44,174,174;right:12%;animation-delay:6.64s}
+@keyframes service-balloon-rise{0%{transform:translate3d(0,0,0) rotate(-5deg);opacity:0}8%{opacity:.34}35%{transform:translate3d(16px,-34vh,0) rotate(4deg);opacity:.34}68%{transform:translate3d(-12px,-72vh,0) rotate(-3deg);opacity:.30}92%{opacity:.25}100%{transform:translate3d(8px,-125vh,0) rotate(5deg);opacity:0}}
+@media(max-width:760px){
+  .service-balloon-intro{inset:74px 0 0}
+  .service-balloon{width:clamp(112px,32vw,142px);height:clamp(142px,39vw,174px);padding:15px 12px 24px;font-size:clamp(.62rem,2.5vw,.76rem)}
+  .balloon-blue,.balloon-pink{left:5%}.balloon-gold,.balloon-purple,.balloon-teal{right:5%}.balloon-green{left:7%}
+}
+@media(prefers-reduced-motion:reduce){.service-balloon-intro{display:none!important}.service-balloon{animation:none!important}}
