@@ -1,3 +1,23 @@
+// Central BizNexa contact details. Update these values only when contact details change.
+const BIZNEXA_CONTACT = Object.freeze({
+  whatsapp: "+971552781061",
+  whatsappDisplay: "+971 55 278 1061",
+  email: "Hellow@biznexa.live"
+});
+
+// Apply centralized contact details to all pages.
+document.querySelectorAll("[data-contact-email]").forEach(el => {
+  el.href = `mailto:${BIZNEXA_CONTACT.email}`;
+  el.textContent = BIZNEXA_CONTACT.email;
+});
+document.querySelectorAll("[data-contact-whatsapp]").forEach(el => {
+  const message = el.dataset.whatsappMessage;
+  el.href = `https://wa.me/${BIZNEXA_CONTACT.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
+  if (el.textContent.trim().match(/^\\+?[\\d\\s()-]+$/)) el.textContent = BIZNEXA_CONTACT.whatsappDisplay;
+  el.target = "_blank";
+  el.rel = "noopener";
+});
+
 const API_BASE = "https://accounting-backend.sarathtaj.workers.dev"; // Change to your deployed HTTPS API URL before launch.
 
 document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
@@ -50,7 +70,7 @@ if (quoteForm) {
       setResult(result, `Thank you. Your enquiry has been received. Reference: ${saved.reference}. We will contact you using the details provided.`);
       quoteForm.reset();
     } catch (err) {
-      setResult(result, `${err.message} You can also email hello@biznexa.ae.`, "error");
+      setResult(result, `${err.message} You can also email ${BIZNEXA_CONTACT.email}.`, "error");
     } finally {
       button.disabled = false; button.textContent = "Submit enquiry ↗";
     }
