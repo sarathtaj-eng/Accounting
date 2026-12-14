@@ -135,7 +135,7 @@ The website uses indicative starting prices and clearly labels them as subject t
 
 Search the frontend files for:
 - `BizNexa` — brand name
-- `hello@biznexa.ae` — placeholder email
+- `Hellow@biznexa.live` — placeholder email
 - `+971 55 894 7115` — BizNexa WhatsApp number
 - `Abu Dhabi, United Arab Emirates` — location text
 - `AED` — currency
